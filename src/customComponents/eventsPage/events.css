@@ -1,0 +1,15 @@
+.eventsContainer{
+    flex: 4;
+    padding: 50px 20px;
+}
+
+.eventsCreateBtnContainer{
+    position: relative;
+    width: 100%;
+}
+
+.createEventBtn{
+    position: absolute;
+    right: 0px;
+    bottom: 30px;
+}

@@ -1,0 +1,15 @@
+.container {
+  font-family: "Quicksand", sans-serif;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(25, 35, 51);
+  width: 100%;
+  gap: 50px;
+}
+
+.alert{
+  width: 40%;
+}

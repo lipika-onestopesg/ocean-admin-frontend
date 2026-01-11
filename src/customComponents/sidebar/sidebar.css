@@ -1,0 +1,111 @@
+.sidebar {
+  flex: 1;
+  max-width: 320px;
+  min-width: 280px;
+  height: calc(100vh - 60px);
+  background-color: rgba(255, 242, 242, 0.864);
+  position: sticky;
+  top: 50px;
+  overflow: auto;
+  border-radius: 7px;
+}
+
+.sidebarWrapper {
+  padding: 15px;
+  padding-right: 5px;
+  color: gray;
+  position: relative;
+}
+
+.sidebarMenu {
+  margin-bottom: 20px;
+  margin-left: 5px;
+}
+
+.sidebarTitle {
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgb(91, 88, 88);
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+.sidebarList {
+  list-style: none;
+  padding: 5px 20px 5px 5px;
+  margin-bottom: 10px;
+}
+
+.sidebarListItem {
+  font-size: 16px;
+  margin: 2.1px;
+  padding: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+}
+
+.sidebarListItem.active {
+  font-weight: 500;
+  color: black;
+  border: rgb(169, 117, 49) solid 1px;
+  background-color: rgb(255, 235, 208);
+  box-shadow: 0px 0px 7px 3px rgb(255, 240, 219);
+}
+
+.sidebarListItem {
+  transition: background-color 0.5s ease-in-out;
+}
+
+.sidebarListItem:hover {
+  outline: 2px solid rgba(245, 194, 181, 0.7);
+}
+
+.sidebarIcon {
+  margin-right: 15px;
+  font-size: 20px !important;
+  position: relative;
+  top: 5px;
+}
+
+.listItemSidebar {
+  position: relative;
+  bottom: 2px;
+}
+
+.redDot{
+  width: 7px;
+  height: 7px;
+  background-color: red;
+  margin-bottom: 15px;
+  margin-left: 2px;
+  border-radius: 50px;
+}
+
+.blueDot{
+  width: 7px;
+  height: 7px;
+  background-color: rgb(46, 165, 244);
+  margin-bottom: 15px;
+  margin-left: 2px;
+  border-radius: 50px;
+}
+
+.yellowDot{
+width: 7px;
+  height: 7px;
+  background-color: rgb(255, 230, 6);
+  margin-bottom: 15px;
+  margin-left: 2px;
+  border-radius: 50px;
+}
+
+.version-number{
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}

@@ -1,0 +1,21 @@
+.containerDashboard {
+    display: flex;
+    position: relative;
+  }
+  .rightPanel{
+    width: 100%;
+    height: 93vh;
+    overflow :auto;
+  }
+  .link {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .version-number{
+    display: flex;
+    position: absolute;
+    right: 50px;
+    bottom: 10px;
+    width: 100px;
+  }

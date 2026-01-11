@@ -1,0 +1,15 @@
+.postsContainer{
+    flex: 4;
+    padding: 50px 20px;
+}
+
+.postCreateBtnContainer{
+    position: relative;
+    width: 100%;
+}
+
+.createPostBtn{
+    position: absolute;
+    right: 0px;
+    bottom: 30px;
+}

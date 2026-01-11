@@ -1,0 +1,15 @@
+.categorysContainer{
+    flex: 4;
+    padding: 50px 20px;
+}
+
+.categoryCreateBtnContainer{
+    position: relative;
+    width: 100%;
+}
+
+.createCategoryBtn{
+    position: absolute;
+    right: 0px;
+    bottom: 30px;
+}

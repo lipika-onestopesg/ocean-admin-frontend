@@ -1,0 +1,26 @@
+.companysContainer{
+    flex: 4;
+    padding: 50px 20px;
+}
+
+.companyCreateBtnContainer{
+    position: relative;
+    width: 100%;
+}
+
+.createCompanyBtn{
+    position: absolute;
+    left: 0px;
+    bottom: 30px;
+}
+
+.companyImageLogo{
+    width: 100%;
+    height: 100%;
+}
+
+.companyImageLogo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}

@@ -1,0 +1,16 @@
+.usersContainer{
+    flex: 4;
+    height : calc(100vh - 50px);
+    padding: 50px 20px;
+}
+
+.userCreateBtnContainer{
+    position: relative;
+    width: 100%;
+}
+
+.createUserBtn{
+    position: absolute;
+    right: 0px;
+    bottom: 30px;
+}
